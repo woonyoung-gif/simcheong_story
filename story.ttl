@@ -1,0 +1,34 @@
+@prefix ex: <http://example.org/fable/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# 이야기
+ex:TortoiseAndHare
+    rdf:type ex:Story ;
+    rdfs:label "토끼와 거북이"@ko ;
+    ex:hasCharacter ex:Hare , ex:Tortoise ;
+    ex:hasEvent ex:Race ;
+    ex:hasMoral ex:Perseverance .
+
+# 등장인물
+ex:Hare
+    rdf:type ex:Character ;
+    rdfs:label "토끼"@ko ;
+    ex:hasTrait "빠르지만 자만함"@ko .
+
+ex:Tortoise
+    rdf:type ex:Character ;
+    rdfs:label "거북이"@ko ;
+    ex:hasTrait "느리지만 성실함"@ko .
+
+# 사건
+ex:Race
+    rdf:type ex:Event ;
+    rdfs:label "달리기 경주"@ko ;
+    ex:participant ex:Hare , ex:Tortoise ;
+    ex:winner ex:Tortoise .
+
+# 교훈
+ex:Perseverance
+    rdf:type ex:Moral ;
+    rdfs:label "꾸준함이 자만을 이긴다"@ko .
